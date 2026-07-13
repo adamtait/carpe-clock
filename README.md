@@ -1,12 +1,12 @@
-# Arduino Death Clock
+# Carpe Clock
 
 Countdown the years/days/seconds remaining in your life.
 
 
 ## What is this?
 
-A death clock. Based on a average life expectancy, you can use this
-clock to countdown the time until your expected last day of life.
+A carpe diem clock. Based on a average life expectancy, you can use
+this clock to countdown the time until your expected last day of life.
 
 I use it as a regular reminder that my life has a limit; a
 best-before-date. This knowledge helps me make better decisions about
@@ -70,9 +70,9 @@ external power source (like one from
 ##### IMPORTANT
 
 Since the Arduino board (a basic one) has no built in clock, it also
-can't find the current time by itself. So, if you unplug your Arduino
-Death Clock then the countdown will return the same as the last time
-you plugged it in.
+can't find the current time by itself. So, if you unplug your Carpe
+Clock then the countdown will return the same as the last time you
+plugged it in.
 
 To resolve this issue, read on.
 
