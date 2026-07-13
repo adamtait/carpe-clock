@@ -5,7 +5,7 @@ Countdown the years/days/seconds remaining in your life.
 
 ## What is this?
 
-A carpe diem clock. Based on a average life expectancy, you can use
+A carpe diem clock. Based on an average life expectancy, you can use
 this clock to countdown the time until your expected last day of life.
 
 I use it as a regular reminder that my life has a limit; a
